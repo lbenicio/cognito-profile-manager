@@ -90,7 +90,7 @@
     "eslint-config-prettier": "^10.1.9",
     "npm-check-updates": "^23.1.1",
     "postcss": "^8",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^7.0.2"
   },
